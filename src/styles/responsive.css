@@ -1,0 +1,105 @@
+@media (max-width: 1180px) {
+  .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .location-card {
+    grid-column: span 2;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-shell {
+    height: 380px;
+  }
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    position: static;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px 4vw;
+  }
+
+  .navbar-actions,
+  .hero-strip,
+  .refresh-controls {
+    width: 100%;
+  }
+
+  .navbar-actions,
+  .hero-strip {
+    align-items: stretch;
+  }
+
+  .hero-strip {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .refresh-controls {
+    justify-content: space-between;
+  }
+
+  .dashboard {
+    width: min(94vw, 680px);
+    padding-top: 18px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .location-card {
+    grid-column: auto;
+  }
+
+  .panel-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .map-shell {
+    height: 420px;
+  }
+
+  .chart-shell {
+    height: 320px;
+  }
+
+  .primary-button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 460px) {
+  .navbar-actions,
+  .refresh-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .status-pill,
+  .theme-toggle,
+  .switch-label {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .map-shell {
+    height: 340px;
+  }
+
+  .panel,
+  .hero-strip,
+  .info-card {
+    padding: 14px;
+  }
+
+  .astronaut-grid {
+    grid-template-columns: 1fr;
+  }
+}
